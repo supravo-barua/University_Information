@@ -7,3 +7,17 @@ oop sessional -206
 toc-217
 eece-269
 math-205
+
+#previous semester
+cse - 105
+cse - 106
+
+cse - 103
+cse - 104
+
+math - 105
+eece - 169
+
+me - 205
+
+
